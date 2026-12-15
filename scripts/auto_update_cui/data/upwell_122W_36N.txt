@@ -130,7 +130,7 @@
              VARIABLE : UPWELLING_INDEX
              DATA SET : Transports from FNMOC 360x181 6-hr pressure
              FILENAME : this_month_transport.nc
-             SUBSET   : 50 points (TIME)
+             SUBSET   : 54 points (TIME)
              LONGITUDE: 122W
              LATITUDE : 36N
                           122W   
@@ -185,3 +185,7 @@
  12-DEC-2026 18:00 / 48:   54.9
  13-DEC-2026 00:00 / 49:   54.8
  13-DEC-2026 06:00 / 50:   42.3
+ 13-DEC-2026 12:00 / 51:   32.3
+ 13-DEC-2026 18:00 / 52:   17.8
+ 14-DEC-2026 00:00 / 53:   31.1
+ 14-DEC-2026 06:00 / 54:   26.8
